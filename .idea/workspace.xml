@@ -6,6 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="347705a4-3930-4bcb-b770-8e9e8347ef44" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -65,7 +66,9 @@
       <updated>1762093241754</updated>
       <workItem from="1762093242852" duration="19788000" />
       <workItem from="1762158276038" duration="6817000" />
-      <workItem from="1762166284835" duration="853000" />
+      <workItem from="1762166284835" duration="3026000" />
+      <workItem from="1762184134750" duration="1734000" />
+      <workItem from="1762260718860" duration="1454000" />
     </task>
     <servers />
   </component>
@@ -84,7 +87,7 @@
     </option>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/parse_edbo$main.coverage" NAME="main Coverage Results" MODIFIED="1762163290338" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/parse_edbo$main.coverage" NAME="main Coverage Results" MODIFIED="1762261459998" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/parse_edbo$test.coverage" NAME="test Coverage Results" MODIFIED="1762110506682" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/parse_edbo$get_specialities.coverage" NAME="get_specialities Coverage Results" MODIFIED="1762107667524" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
